@@ -278,53 +278,53 @@
 						<h2 class="r-fit-text">Permutation Theorem</h2>
 					</section>
 					<section style="text-align:left;" data-auto-animate>
-						<p class="fragment">$next(t)$ — ближайший момент, когда можно будет бросить мяч, который был брошен в момент $t$.</p>
+						<p class="fragment">$next(t)$ — the nearest moment when the ball thrown at moment $t$ can be thrown again.</p>
 						<p class="fragment">$next(t) = t + h(t)$</p>
-						<p class="fragment">$next(t)$ — ещё и момент приземления мяча, брошенного в $t$.</p>
+						<p class="fragment">$next(t)$ is also when the ball thrown at $t$ lands.</p>
 					</section>
 					<section style="text-align:left;" data-auto-animate>
-						<p>$next(t)$ — ещё и момент приземления мяча, брошенного в $t$.</p>
-						<p class="fragment">Чтобы два мяча не падали в одну руку, нужно</p>
-						<p class="fragment fade-in-then-semi-out">чтобы $next(t)$ не повторялись</p>
-						<p class="fragment">чтобы $next(t)$ была инъективна</p>
+						<p>$next(t)$ is also when the ball thrown at $t$ lands.</p>
+						<p class="fragment">For two balls not to land in the same hand, we need</p>
+						<p class="fragment fade-in-then-semi-out">$next(t)$ to never repeat</p>
+						<p class="fragment">$next(t)$ to be injective</p>
 					</section>
 					<section style="text-align:left;" data-auto-animate>
-						<p>$next(t)$ — ещё и момент приземления мяча, брошенного в $t$.</p>
-						<p class="fragment">Чтобы не было бросков из пустой руки, нужно</p>
-						<p class="fragment">в каждый* момент приземлялся какой-то мяч</p>
-						<p class="fragment">$next(t) = t + 0$ если в $t$ ничего не бросаем</p>
+						<p>$next(t)$ is also when the ball thrown at $t$ lands.</p>
+						<p class="fragment">To avoid throwing from an empty hand, we need</p>
+						<p class="fragment">some ball to land at every* moment</p>
+						<p class="fragment">$next(t) = t + 0$ if we throw nothing at $t$</p>
 					</section>
 					<section style="text-align:left;" data-auto-animate>
-						<p>$next(t)$ — ещё и момент приземления мяча, брошенного в $t$.</p>
-						<p>Чтобы не было бросков из пустой руки, нужно</p>
-						<p class="fragment fade-in-then-semi-out">чтобы $\forall t \exists s: next(s) = t$</p>
-						<p class="fragment">чтобы $next(t)$ была сюрьективна</p>
+						<p>$next(t)$ is also when the ball thrown at $t$ lands.</p>
+						<p>To avoid throwing from an empty hand, we need</p>
+						<p class="fragment fade-in-then-semi-out">$\forall t \exists s: next(s) = t$</p>
+						<p class="fragment">$next(t)$ to be surjective</p>
 					</section>
 					<section style="text-align:left;" data-auto-animate>
-						<p>Паттерн заданный высотами $h(t)$ корректен</p>
-						<p class="fragment"> $\iff$ $next(t) = t + h(t)$ — биекция</p>
-						<p class="fragment">Паттерн $h_0 ... h_{p-1}$ корректен $\iff$</p>
-						<p class="fragment">$n(t) = (t + h_t) \mod p \ $ — биекция на $0..p-1$</p>
+						<p>A pattern defined by heights $h(t)$ is valid</p>
+						<p class="fragment"> $\iff$ $next(t) = t + h(t)$ is a bijection</p>
+						<p class="fragment">A pattern $h_0 ... h_{p-1}$ is valid $\iff$</p>
+						<p class="fragment">$n(t) = (t + h_t) \mod p \ $ bijects $0..p-1$</p>
 					</section>
 					<!--section style="text-align:left;" data-auto-animate>
-						<p>Пусть теперь $h(t)$ имеет период $p$</p>
+						<p>Now let $h(t)$ have period $p$</p>
 						<p>$h(t) = h[t\mod p]$</p>
 						<p class="fragment">$next(t + kp) = t + kp + h(t + kp)$</p>
 						<p class="fragment">$next(t + kp) = kp + t + h(t)$</p>
 						<p class="fragment">$next(t + kp) = next(t) + kp$</p>
-						<p class="fragment">$next$ как бы периодична, но с линейным сдвигом на период каждый период.</p>
+						<p class="fragment">$next$ is almost periodic, but shifted linearly by the period each period.</p>
 					</section>
 					<section style="text-align:left;" data-auto-animate>
-						<p>Пусть теперь $h(t)$ имеет период $p$</p>
+						<p>Now let $h(t)$ have period $p$</p>
 						<p>$next(t + kp) = next(t) + kp$</p>
-						<p>$next$ как бы периодична, но с линейным сдвигом на период каждый период.</p>
+						<p>$next$ is almost periodic, but shifted linearly by the period each period.</p>
 						<p class="fragment">$n(t) = next(t) \mod p \quad (t \in \Z_p)$</p>
-						<p class="fragment">$next(t)$ — биекция $\iff$ $n(t)$ — биекция?</p>
+						<p class="fragment">$next(t)$ is a bijection $\iff$ $n(t)$ is a bijection?</p>
 					</section-->
 					<section style="text-align:left;">
 						<h2>Permutation Theorem</h2>
-						<p>Паттерн $h_0 ... h_{p-1}$ корректный $\iff$</p>
-						<p>$(h_t + t) \mod p$ — перестановка $0 ... p-1$</p>
+						<p>A pattern $h_0 ... h_{p-1}$ is valid $\iff$</p>
+						<p>$(h_t + t) \mod p$ is a permutation of $0 ... p-1$</p>
 					</section>
 					<section>
 						<h2>1331</h2>
@@ -345,11 +345,11 @@
 						<p class="fragment">✔</p>
 					</section>
 					<section>
-						<p>Высоты, начиная с 10 обозначают буквами A..Z</p>
-						<p class="fragment">Поэтому некоторые слова можно жонглировать :)</p>
+						<p>Heights of 10 and above are denoted by letters A..Z</p>
+						<p class="fragment">That's why some words can be juggled :)</p>
 					</section>
 					<section>
-						<p>Некоторые жонглируемые слова:</p>
+						<p>Some jugglable words:</p>
 						<p><code>THEOREM</code>, <code>MIME</code>, <code>LISP</code>, <code>EMAIL</code>, <code>NERDS</code>...</p>
 						<a href="https://github.com/adekcz/JugglableWords/blob/master/SiteSwapsWords/src/resultas.txt" class="fragment">github.com/adekcz/JugglableWords</a>
 					</section>
@@ -358,84 +358,84 @@
 
 				<section>
 					<section>
-						Сколько шаров нужно, для жонглирования <code>THEOREM</code>?
+						How many balls are needed to juggle <code>THEOREM</code>?
 					</section>
 					<section>
-						Сколько шаров нужно, для жонглирования <code>531</code>?
+						How many balls are needed to juggle <code>531</code>?
 					</section>
 					<section data-auto-animate>
-						<h4>Сколько мячей нужно, для жогнлирования паттерна?</h4>
+						<h4>How many balls are needed to juggle a pattern?</h4>
 						<table>
 							<tr>
-								<th>Паттерн</th>
-								<th>Количество мячей</th>
+								<th>Pattern</th>
+								<th>Number of balls</th>
 							</tr>
 							<tr>
-								<td>«0»</td>
+								<td>"0"</td>
 								<td>0</td>
 							</tr>
 							<tr>
-								<td>«1»</td>
+								<td>"1"</td>
 								<td>1</td>
 							</tr>
 							<tr>
-								<td>«2»</td>
+								<td>"2"</td>
 								<td>2</td>
 							</tr>
 							<tr>
-								<td>«3»</td>
+								<td>"3"</td>
 								<td>3</td>
 							</tr>
 							<tr>
-								<td>«4»</td>
+								<td>"4"</td>
 								<td>4</td>
 							</tr>
 							<tr>
-								<td>«p»</td>
+								<td>"p"</td>
 								<td>p</td>
 							</tr>
 						</table>
 					</section>
 					<section data-auto-animate>
-						<h4>Сколько мячей нужно, для жогнлирования паттерна?</h4>
+						<h4>How many balls are needed to juggle a pattern?</h4>
 						<table>
 							<tr>
-								<th>Паттерн</th>
-								<th>Количество мячей</th>
+								<th>Pattern</th>
+								<th>Number of balls</th>
 							</tr>
 							<tr>
-								<td>«p»</td>
+								<td>"p"</td>
 								<td>p</td>
 							</tr>
 							<tr class="fragment">
-								<td>«51»</td>
+								<td>"51"</td>
 								<td>3</td>
 							</tr>
 							<tr class="fragment">
-								<td>«441»</td>
+								<td>"441"</td>
 								<td>3</td>
 							</tr>
 							<tr class="fragment">
-								<td>«55500»</td>
+								<td>"55500"</td>
 								<td>3</td>
 							</tr>
 							<tr class="fragment">
-								<td>«53»</td>
+								<td>"53"</td>
 								<td>4</td>
 							</tr>
 							<tr class="fragment">
-								<td>«5564»</td>
+								<td>"5564"</td>
 								<td>5</td>
 							</tr>
 						</table>
 					</section>
 					<section>
 						<h2>Average Theorem</h2>
-						<p>Количество мячей = среднее чисел в паттерне</p>
+						<p>Number of balls = average of the pattern's numbers</p>
 					</section>
 					<section data-auto-animate>
 						<h2>531</h2>
-						<p class="fragment">Как можно локальным изменением сделать из этого паттерна другой валидный?</p>
+						<p class="fragment">How can a local change turn this pattern into another valid one?</p>
 						<pre class="fragment"><code class="language-plaintext">
 							 _________
 							|    _    |
@@ -505,14 +505,14 @@
 						<p class="fragment">531 → 441 → 423 → 333</p>
 					</section>
 					<section>
-						<p>Сколько мячей нужно, чтобы жонглировать 531?</p>
-						<p class="fragment">Столько же, сколько нужно для 333</p>
+						<p>How many balls are needed to juggle 531?</p>
+						<p class="fragment">The same number as needed for 333</p>
 					</section>
 				</section>
 
 
 				<section>
-					<p>Новые паттерны!</p>
+					<p>New patterns!</p>
 					<p class="fragment">441 — ?</p>
 					<p class="fragment">5551 — <a href="https://youtube.com/watch?v=7dwgusHjA0Y&si=EnSIkaIECMiOmarE&t=745">proof</a></p>
 				</section>
@@ -520,39 +520,38 @@
 
 				<section>
 					<section>
-						<div class="r-fit-text">Нерегулярные паттерны</div>
+						<div class="r-fit-text">Irregular patterns</div>
 						<small>1995 Siteswaps, State Diagrams, and New Ideas. Charlie Dancey and Martin Probert</small>
 						<small>2004 Siteswap state diagrams. Hans Lundmark</small>
 					</section>
 					<section data-auto-animate>
-						<h2 class="r-fit-text">Жонглёр — ДКА</h2>
+						<h2 class="r-fit-text">Juggler — Finite State Machine</h2>
 					</section>
 					<section data-auto-animate>
-						<h2>Жонглёр — ДКА</h2>
+						<h2 class="r-fit-text">Juggler — Finite State Machine</h2>
 						<ul>
-							<li class="fragment">Состояние:</li>
+							<li class="fragment">State:</li>
 							<ul>
-								<li class="fragment">высоты шаров перед броском</li>
-								<li class="fragment"><em>высота</em> — количество тактов до броска</li>
+								<li class="fragment">heights of the balls before the throw</li>
+								<li class="fragment"><em>height</em> — number of beats until the throw</li>
 							</ul>
-							<li class="fragment">Допустимые переходы:</li>
+							<li class="fragment">Allowed transitions:</li>
 							<ul class="fragment">
-								<li>мяч на высоте 0, перемещается на любую <em>свободную</em> высоту</li>
-								<li>все высоты уменьшаются на 1</li>
+								<li>a ball at height 0 moves to any <em>free</em> height</li>
+								<li>all heights decrease by 1</li>
 							</ul>
 						</ul>
 					</section>
 					<section>
-						<h2>«Выброс» (555000)</h2>
+						<h2>"Flash" (55500)</h2>
 						<pre><code class="language-plaintext">
 							--111| 5
 							1--11| 5
 							11--1| 5
 							111--| 0
 							-111-| 0
-							--111| 0
 							  	 ↑
-							     это низ
+							     this is the bottom
 						</code></pre>
 					</section>
 					<section>
@@ -563,7 +562,7 @@
 							-1-11| 5
 							1-1-1| 1
 							  	 ↑
-							     это низ
+							     this is the bottom
 						</code></pre>
 					</section>
 					<section data-auto-animate>
@@ -596,47 +595,43 @@
 					</section>
 					<section data-auto-animate>
 						<img width="60%" src="b3h5.png">
-						<p class="small">3 мяча, высота не более 5</p>
+						<p class="small">3 balls, height at most 5</p>
 					</section>
 					<section data-auto-animate>
 						<img width="80%" src="b3h5-compact.png">
-						<p class="small">3 мяча, высота не более 5</p>
+						<p class="small">3 balls, height at most 5</p>
 					</section>
 					<section data-auto-animate>
 						<table>
 							<tr>
 								<td width="33%">
 									<img src="b3h4-compact.png">
-									<p class="small">3 мяча, высота до 4</p>
+									<p class="small">3 balls, height up to 4</p>
 								</td>
 								<td width="33%" class="fragment">
 									<img src="b4h5-compact.png">
-									<p class="small">4 мяча, высота до 5</p>
+									<p class="small">4 balls, height up to 5</p>
 								</td>
 								<td width="33%" class="fragment">
 									<img src="b5h6-compact.png">
-									<p class="small">5 мячей, высота до 6</p>
+									<p class="small">5 balls, height up to 6</p>
 								</td>
 							</tr>
 						</table>
 					</section>
 					<section data-auto-animate>
 						<img width="60%" src="b5h7-compact.png">
-						<p class="small">5 мячей, высота не более 7</p>
+						<p class="small">5 balls, height at most 7</p>
 					</section>
 				</section>
 				<section>
-					<h2>Ссылки</h2>
+					<h2>Links</h2>
 					<ul>
 						<li><a href="http://ultramatos.free.fr/paper/Hans-Lundmark_siteswap-state-diagrams.pdf">Siteswap state diagrams, Hans Lundmark</a></li>
 						<li><a href="https://mathweb.ucsd.edu/~fan/ron/papers/04_05_juggling.pdf">Juggling Patterns, Passing and Posets, Joe Buhler & Ron Graham</a></li>
-						<li><a href="https://jugglinglab.org/anim">Визуализатор жонглирования</a></li>
+						<li><a href="https://jugglinglab.org/anim">Juggling visualizer</a></li>
 						<li><a href="https://sharmaeklavya2.github.io/blog/juggling-theory.html">The Math behind Juggling, Eklavya's Blog</a></li>
-						<li><a href="https://jugglers.ru">https://jugglers.ru</a></li>
 					</ul>
-				</section>
-				<section>
-					<img src="lecture9-qr.png">
 				</section>
 			</div>
 		</div>
